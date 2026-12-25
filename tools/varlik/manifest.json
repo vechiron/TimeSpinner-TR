@@ -1,0 +1,42 @@
+{
+  "surum": "1.0.0",
+  "steamBuildId": "24077286",
+  "ceviri": [
+    "01-arayuz.txt",
+    "02-envanter.txt",
+    "03-gunluk.txt",
+    "04-gunluk.txt",
+    "05-gunluk.txt",
+    "06-gunluk.txt",
+    "07-diyalog.txt",
+    "08-diyalog.txt",
+    "09-diyalog.txt",
+    "10-diyalog.txt",
+    "11-diyalog.txt",
+    "12-diyalog.txt",
+    "13-diyalog.txt",
+    "14-diyalog.txt",
+    "15-diyalog.txt"
+  ],
+  "girdi": {
+    "Timespinner.exe": "d5625843140246db931b633f4cf7bfe1c41fcd325dc895afa18b252eff01b63a",
+    "Content/TextureDatabase.dat": "3ef90c8d775ea3103f1e0fde2885a6abf9538c063f4dcf5330135de8dc7057ea",
+    "Content/Overlays/Menu/LocFlags.xnb": "65fb48dfeadfadf61d6f117f0b4eedf94d8ae242a7d1ca85eb602d88ae0ee127",
+    "Content/Overlays/PlayerHUD/LocToastLatin.xnb": "68ec4dec3213a6255cfe764796ed87841278fab76da9dbb435d03e63563acc28",
+    "Content/Overlays/PlayerHUD/LevelUp.xnb": "6dbf68465275d171b31f7f098719f243ed010f124e2146618a812f8ba6c8c045",
+    "Content/Overlays/Menu/PauseMenu.xnb": "1047104c2f9ad9cff8ba5d3a289fa49960737b0602bb6516eafecf5c5dc1e7f9",
+    "Content/Overlays/PlayerHUD/AreaTitles.xnb": "52e9cbc23950ee1c7be1c9905f6a1728b102ae4c37ab1c4aac03aa0c8b2cd8a7",
+    "Content/Localization/TimespinnerStrings.txt": "26c1ac64c7e61e91f2e8e886433ed18a24c1059ddfdab20459b2c742f65a2f8a",
+    "Content/Localization/ES.txt": "b77a15b153c452da5ff6e1b90b33f3bfd6d1afd6fb71bc3dd33199eb856b2adb"
+  },
+  "cikti": {
+    "Timespinner.exe": "feda8c296732be781277179e3655dfad3bbece4b2603ec7910b0572f541e15cc",
+    "Content/Overlays/Menu/LocFlags.xnb": "6793d0f30401bbbb65162e75950043d957b8060b1608bcad68e47fa4a4d26c07",
+    "Content/Overlays/PlayerHUD/LocToastLatin.xnb": "9d044f8a861e46052b1a07594cf92879a9bcaf2c90d67d546c3bb89469ac6615",
+    "Content/Overlays/PlayerHUD/LevelUp.xnb": "23d3d3c7ab02879ec64108c75afb48008ce985aac336f79777d80250bda2bfe9",
+    "Content/Overlays/Menu/PauseMenu.xnb": "531a126bcad2f46f26af4078412b144aab535970ee0cee5ef8f74979acb43a97",
+    "Content/Overlays/PlayerHUD/AreaTitles_TR.xnb": "b007561bd6d074f08b729046bfb05189a57d51a4338a810752625f54e663a524",
+    "Content/TextureDatabase.dat": "66554351fce7c8a20598f4ff7559a2c5368104ea2f0fdf344957e16ce1c19e95",
+    "Content/Localization/TR.txt": "a9ef25dca3245a2305847ef7798825ae096aa91f8d1e1a25d2928b34b9da8316"
+  }
+}

@@ -226,7 +226,7 @@ function denetle(eskiXnb, yeniXnb, kareler, onayli) {
 
 function uret(cikis) {
   if (!cikis) { console.log('kullanım: node tools/bildirim.mjs uret <çıkış-klasörü>'); process.exit(2); }
-  // Oyun klasörüne yazan tek araç oyuna-kur.mjs (CLAUDE.md → Harita).
+  // Oyun klasörüne yazan tek araç oyuna-kur.mjs.
   if ((path.resolve(cikis) + path.sep).toLowerCase().startsWith(path.resolve(OYUN).toLowerCase() + path.sep)) throw new Error('oyun klasörüne yazılmaz');
   const girdi = girdiOku(), { xnb, kareler } = locToastYamala(girdi);
   const f = path.resolve(cikis, REL.locToast), jf = f.replace(/\.xnb$/, '-kareler.json');

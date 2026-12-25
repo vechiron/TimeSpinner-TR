@@ -464,7 +464,7 @@ async function cizKomut() {
 function uretKomut(cikis, sessiz = false) {
   if (!cikis) throw new Error('kullanım: node tools/seviye.mjs uret <cikis-klasoru>');
   const kok = path.resolve(cikis);
-  // Oyun klasörüne yazan tek araç oyuna-kur.mjs (CLAUDE.md → Harita).
+  // Oyun klasörüne yazan tek araç oyuna-kur.mjs.
   if ((kok + path.sep).toLowerCase().startsWith(path.resolve(OYUN).toLowerCase() + path.sep)) throw new Error('oyun klasörüne yazılmaz');
   const girdi = fs.readFileSync(orijinal(OYUN_REL)), { xnb, kareler } = levelUpYamala(girdi);
   const hedef = path.join(kok, OYUN_REL), jsonYol = hedef.replace(/\.xnb$/, '-kareler.json');
