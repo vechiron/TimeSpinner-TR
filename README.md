@@ -1,10 +1,26 @@
-# Timespinner Türkçe Yama
+# Timespinner – Türkçe Yama
 
-Timespinner'a (Steam, Windows) **yeni bir dil olarak Türkçe** ekler. Dil menüsünde Türk bayrağıyla görünür; var olan hiçbir dilin yerini almaz.
+Timespinner'a yeni bir dil olarak Türkçe ekler. Menüler, envanter, günlük ve konuşmaların tamamı çevrildi, Türkçe harfler oyunda doğru görünür. Oyunda resim olarak duran bölge başlıkları ve seviye atlama yazısı da Türkçe olarak yeniden çizildi. Var olan hiçbir dilin yerini almaz, dil menüsünde Türk bayrağıyla görünür.
 
-- Menüler, envanter, günlük ve diyalogların tamamı Türkçeye çevrildi.
-- Türkçe harfler (ç ğ ı İ ö ş ü) oyunda doğru görünür.
-- Oyunda resim olarak duran bölge başlıkları ve seviye atlama yazısı ("LEVEL UP" yerine "Seviye Yükseldi") Türkçe karşılıklarıyla yeniden çizildi.
+<p align="center">
+  <a href="https://github.com/vechiron/TimeSpinner-TR/releases/latest/download/TimespinnerTR-Kurulum.exe"><img src="gorseller/dugme-indir.png" width="210" alt="Yamayı indir"></a>
+</p>
+
+<p align="center">
+  TimespinnerTR-Kurulum.exe, 94,7 MB · <a href="https://github.com/vechiron/TimeSpinner-TR/releases">Tüm sürümler</a>
+</p>
+
+<p align="center">
+  Hazırlayan: <b>Vechiron</b>
+</p>
+
+<p align="center">
+  <a href="https://kick.com/vechiron"><img src="gorseller/dugme-kick.png" width="104" alt="Kick"></a>
+  <a href="https://www.youtube.com/@vechiron"><img src="gorseller/dugme-youtube.png" width="134" alt="YouTube"></a>
+  <a href="https://discord.gg/pGhysmFGEE"><img src="gorseller/dugme-discord.png" width="128" alt="Discord"></a>
+</p>
+
+## Oyunda nasıl görünüyor?
 
 <p align="center">
   <img src="gorseller/dil-menusu.png" width="32%" alt="Dil menüsündeki Türk bayrağı kutusu (araçla üretilmiş önizleme)">
@@ -14,19 +30,9 @@ Timespinner'a (Steam, Windows) **yeni bir dil olarak Türkçe** ekler. Dil menü
 
 Soldaki bayrak, dil menüsündeki kutunun araçla üretilmiş önizlemesidir; oyundan alınmış ekran görüntüsü değildir. Ortadaki ve sağdaki kareler oyundan alınmıştır. Diyalog karesinde büyük U ve D harflerinin solundaki küçük çıkıntı oyunun kendi yazı tipinin biçimidir.
 
-**Çevirinin tamamı yapay zekâ (Claude) ile yapıldı;** bir insan çevirmen baştan sona okumadı. Terimler tek bir sözlükte toplandı ve tutarlılık için denetlendi, metnin bir kısmı örnekleme yoluyla okundu. Yanlış ya da kulağa garip gelen bir yer görürseniz [Issues](https://github.com/vechiron/TimeSpinner-TR/issues) bölümünden bildirin.
-
-Hazırlayan: **Vechiron**
-
-## ⬇ İndir
-
-### [Kurulum programını indir (TimespinnerTR-Kurulum.exe)](https://github.com/vechiron/TimeSpinner-TR/releases/latest/download/TimespinnerTR-Kurulum.exe)
-
-Başka bir şey kurmanız ya da komut yazmanız gerekmez: indirin, çalıştırın, kurulum kendisi yapar.
-
 ## Nasıl kurulur?
 
-1. Yukarıdaki düğmeden **TimespinnerTR-Kurulum.exe** dosyasını indirin.
+1. Yukarıdaki düğmeden **TimespinnerTR-Kurulum.exe** dosyasını indirin. Başka bir şey kurmanız gerekmez.
 2. Çift tıklayıp çalıştırın. Windows "Bilinmeyen yayımcı" uyarısı verirse **Ek bilgi**ye, sonra **Yine de çalıştır**a tıklayın.
 3. Açılan pencerede **1** yazıp Enter'a basın. Program oyunu kendisi bulur ve Türkçeyi kurar.
 4. Oyunu açın, dil menüsünden Türk bayraklı seçeneği seçin.
@@ -44,10 +50,6 @@ Gereken tek şey: bilgisayarınızda Steam'den kurulu Timespinner (Windows).
 **Windows ya da antivirüs uyarı veriyor, güvenli mi?** Program dijital olarak imzalı olmadığı için Windows "Bilinmeyen yayımcı" der, bazı antivirüsler de "şüpheli" diyebilir. Bu bir yanlış alarmdır. Nedeni ve indirdiğiniz dosyanın buradaki sürüm olduğunu nasıl doğrulayacağınız sayfanın altında, **Geliştiriciler ve meraklılar için** bölümünde.
 
 **Dosya neden 94,7 MB?** Program kendi içinde Node.js taşıyor. Oyunun hiçbir dosyası içinde yok.
-
-Tüm sürümler: [Releases](https://github.com/vechiron/TimeSpinner-TR/releases)
-
----
 
 ## Geliştiriciler ve meraklılar için
 
@@ -145,6 +147,24 @@ Sınamada bazı senaryolar atlanır (çıktıda `ATLANDI` yazar). Biri `--zincir
 **Aynı exe çıkar mı?** Bu sürümün exe'si, depo ayrı bir klasöre kopyalanıp yukarıdaki iki komutla yeniden derlendiğinde yukarıdaki tablodaki SHA-256 ile bayt bayt aynı çıktı. Bunun için iki koşul gerekir: aynı Node.js sürümü (v24.22.1; exe, derleyen Node'un bir kopyasını taşır) ve oyunun aynı sürümü (Steam yapı numarası 24077286; beklenen karmalar oyunun özgün dosyalarından çıkar). Karşılaştırma tek bir bilgisayarda ve tek bir Node.js sürümüyle yapıldı.
 
 </details>
+
+## Sorun bildirme
+
+Yanlış, tuhaf ya da eksik bir metin görürseniz veya kurulumda sorun yaşarsanız [Discord sunucumdan](https://discord.gg/pGhysmFGEE), mümkünse ekran görüntüsüyle bildirin. Bu depo yorumlara ve bildirimlere kapalı.
+
+## Destek
+
+Yama ücretsiz olarak herkesin kullanımına açık. Beğenip destek olmak isteyenler [Kick kanalıma](https://kick.com/vechiron) abone olabilir. Yaptığım öteki Türkçe yamalar [GitHub sayfamda](https://github.com/vechiron?tab=repositories).
+
+Çevirinin tamamı yapay zekâ (Claude) ile yapıldı; bir insan çevirmen baştan sona okumadı. Terimler tek bir sözlükte toplandı ve tutarlılık için denetlendi, metnin bir kısmı örnekleme yoluyla okundu.
+
+## İletişim
+
+**Ahmet Gürkan** (Vechiron) · [vechiron@gmail.com](mailto:vechiron@gmail.com)
+
+Oyunun yapımcıları ya da hak sahipleri bu yamayla ilgili her türlü isteği, kaldırılması dahil, bu adrese yazabilir.
+
+*To the developers and rights holders: this is a free, non-commercial fan project. If you would like anything changed or removed, please write to the address above.*
 
 ## Lisans
 
