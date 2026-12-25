@@ -27,12 +27,11 @@ Timespinner'a yeni bir dil olarak Türkçe ekler. Menüler, envanter, günlük v
 ## Oyunda nasıl görünüyor?
 
 <p align="center">
-  <img src="gorseller/dil-menusu.png" width="32%" alt="Dil menüsündeki Türk bayrağı kutusu (araçla üretilmiş önizleme)">
-  <img src="gorseller/durum-menusu.png" width="32%" alt="Durum menüsü: Küreler, Ekipman, Yoldaşlar, Eşyalar, Harita, Kalıntılar, Günlük, Seçenekler, Oyundan Çık">
-  <img src="gorseller/diyalog.png" width="32%" alt="Selen'in diyalog balonu: ğ, ı, ş, ö, ü harfleri doğru görünür">
+  <img src="gorseller/diyalog.png" width="49%" alt="Selen'in sözleri: Pekâlâ, hediyelerin bu kadar. Seni kutlamana bırakayım.">
+  <img src="gorseller/durum-menusu.png" width="49%" alt="Durum menüsü: Küreler, Ekipman, Yoldaşlar, Eşyalar, Harita, Kalıntılar, Günlük, Seçenekler, Oyundan Çık">
+  <img src="gorseller/konusma.png" width="49%" alt="Selen'in sözleri: Başka seçeneğimiz yok. Onları kurtarmak için onlarla bağımızı feda etmeliyiz.">
+  <img src="gorseller/harita.png" width="49%" alt="Harita: Lachiem (Günümüz), İşareti Kaldır, İşaret Rengini Değiştir">
 </p>
-
-Soldaki bayrak, dil menüsündeki kutunun araçla üretilmiş önizlemesidir; ortadaki ve sağdaki kareler oyundan alınmıştır.
 
 ## Gereksinimler
 
